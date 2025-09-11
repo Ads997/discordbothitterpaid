@@ -65,7 +65,7 @@ client.on("messageCreate", async message => {
                 "> `・` Our dedicated team holds digital goods until payment is 100% verified, releasing them promptly to guarantee a scam-free environment.\n\n" +
                 "> `・` We middleman all things digital, from Roblox Limiteds to in-game items from any game with a trading feature implemented, such as Adopt Me, MM2, Da Hood, and more!"
             )
-            .setColor(0x97e745)
+            .setColor(0x0b4d8)
             .setImage(giflink)
             .setThumbnail(giflink)
             .setFooter({ text: "Arctic Traders - Ticket Panel & System", iconURL: giflink });
